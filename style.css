@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    font-family: Century;
+}
+
+.container {
+    width: 1343px;
+    height: 3184px;
+    background-color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 152px;
+    background-color: #EDF2E5;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+}
+
+.header__link {
+    text-decoration: none;
+    color: black;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.header__link:hover {
+    background-color: #9ca78b;
+    color: white;
+    border-radius: 3px;
+}
+
+.header__phone {
+    color: black;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.header__logo {
+    width: 128px;
+    height: 119px;
+    border-radius: 437px;
+}
+
+.cottage__hello {
+    position: relative;
+    width: 1343px;
+    height: 753px;
+}
+
+.cottage__img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 70%;
+}
+
+.center__hello {
+    display: flex;
+    justify-self: center;
+    top: 330px;
+    position: relative;
+    color: white;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.down__hello {
+    display: flex;
+    justify-self: center;
+    top: 631px;
+    position: relative;
+    color: rgb(255, 255, 255);
+    font-size: 32px;
+    font-weight: 400;
+    opacity: 70%;
+}
+
+.house__cards {
+    position: relative;
+    width: 100%;
+    height: 1901px;
+}
+
+.upper__text{
+    display: flex;
+    justify-content: center;
+    margin-top: 83px;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.underupper__text {
+    display: flex;
+    justify-content: center;
+    margin: 17px 75px 42px;
+    font-size: 24px;
+    font-weight: 400;
+    opacity: 60%;
+}
+
+.house__card1 {
+    display: flex;
+    justify-self: center;
+    width: 1243px;
+    height: 512px;
+    border-radius: 64px;
+    border: solid 8px #EDF2E5;
+}
+
+.house__card1_img {
+    width: 353px;
+    height: 353px;
+    border-radius: 50px;
+    margin: 44px 44px 115px 46px;
+}
+
+.house__card2_img {
+    width: 353px;
+    height: 353px;
+    border-radius: 50px;
+    margin: 44px 44px 115px 46px;
+}
+
+.house__card3_img {
+    width: 353px;
+    height: 353px;
+    border-radius: 50px;
+    margin: 44px 44px 115px 46px;
+}
+
+.banya__card1_img {
+    width: 353px;
+    height: 353px;
+    border-radius: 50px;
+    margin: 44px 447px 115px 0;
+}
+
+.banya__card2_img {
+    width: 353px;
+    height: 353px;
+    border-radius: 50px;
+    margin: 44px 447px 115px 0;
+}
+
+.banya__card3_img {
+    width: 353px;
+    height: 353px;
+    border-radius: 50px;
+    margin: 44px 447px 115px 0;
+}
+
+.house__card2 {
+    display: flex;
+    justify-self: center;
+    width: 1243px;
+    height: 512px;
+    border-radius: 64px;
+    border: solid 8px #EDF2E5;
+    margin-top: 51px;
+}
+
+.house__card3 {
+    display: flex;
+    justify-self: center;
+    width: 1243px;
+    height: 512px;
+    border-radius: 64px;
+    border: solid 8px #EDF2E5;
+    margin-top: 51px;
+}
+
+.button__card {
+    position: absolute;
+    margin: 407px 79px 42px 894px;
+    border: none;
+    width: 273px;
+    height: 63px;
+    background-color: #E3C978;
+    color: white;
+    font-size: 25px;
+    font-weight: 400;
+    border-radius: 20px;
+    box-shadow: 2px 4px 4px rgb(0, 0, 0, 0.3);
+}
+
+.button__card:hover {
+    background-color: #d77e59;
+}
+
+.house__card_name {
+    position: absolute;
+    margin-top: 44px;
+    margin-left: 880px;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.description__card1 {
+    display: flex;
+    width: 750px;
+    position: absolute;
+    align-self: flex-end;
+    margin-bottom: 30px;
+    margin-left: 50px;
+    font-size: 18px
+}
+
+.description__card2 {
+    display: flex;
+    width: 750px;
+    position: absolute;
+    align-self: flex-end;
+    margin-bottom: 21px;
+    margin-left: 50px;
+    font-size: 18px;
+}
+
+.description__card3 {
+    display: flex;
+    width: 750px;
+    position: absolute;
+    align-self: flex-end;
+    margin-bottom: 21px;
+    margin-left: 50px;
+    font-size: 18px;
+}
+
+.programm__card1 {
+    position: absolute;
+    width: 350px;
+    font-size: 23px;
+    margin-left: 830px;
+    margin-top: 105px;
+}
+
+.programm__card2 {
+    position: absolute;
+    width: 350px;
+    font-size: 23px;
+    margin-left: 830px;
+    margin-top: 105px;
+}
+
+.programm__card3 {
+    position: absolute;
+    width: 350px;
+    font-size: 23px;
+    margin-left: 830px;
+    margin-top: 105px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 302px;
+    background-color: #CAD8B5;
+}
+
+.footer__logo {
+    width: 231px;
+    height: 215px;
+    border-radius: 437px;
+}
+
+.footer__text1 {
+    width: 344px;
+    height: 150px;
+    font-size: 29px;
+    list-style-type: none;
+}
+
+.footer__text2 {
+    width: 344px;
+    height: 150px;
+    font-size: 29px;
+}
